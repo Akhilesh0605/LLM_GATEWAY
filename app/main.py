@@ -6,6 +6,7 @@ Redis semantic caching, neural complexity classification, and routing.
 """
 
 import uuid
+from time import perf_counter
 from datetime import date
 from typing import List
 from contextlib import asynccontextmanager
@@ -293,7 +294,9 @@ async def handle_query(
     request_id = str(uuid.uuid4())
 
     # Step 1: Neural classification
-    complexity_score, tier = classifier_service.classify(request.query)
+    cache_started = perf_counter()
+    query_embedding = classifier_service.encode(request.query)
+    complexity_score, tier = classifier_service.classify_embedding(query_embedding)
 
     # Step 2: Check Redis Semantic Cache
     cached_response, similarity_score = await check_cache(
@@ -301,7 +304,9 @@ async def handle_query(
         tier=tier,
         redis_client=redis_client,
         user_id=user.id,
+        query_embedding=query_embedding,
     )
+    cache_latency_ms = (perf_counter() - cache_started) * 1000
 
     # Step 3 (Cache HIT): Return cached answer ($0 cost, ~15ms)
     if cached_response is not None:
@@ -314,7 +319,7 @@ async def handle_query(
             complexity_score=complexity_score,
             tier=tier.value,
             cache_hit=True,
-            latency_ms=0.0,
+            latency_ms=cache_latency_ms,
             tokens_used=0,
             cost_usd=0.0,
             user_id=user.id,
@@ -328,7 +333,7 @@ async def handle_query(
             tier=tier,
             complexity_score=complexity_score,
             cache_hit=True,
-            latency_ms=0.0,
+            latency_ms=cache_latency_ms,
             tokens_used=0,
             cost_usd=0.0,
             similarity_score=round(similarity_score, 3),
@@ -357,6 +362,7 @@ async def handle_query(
         tier=result["tier"],
         redis_client=redis_client,
         user_id=user.id,
+        query_embedding=query_embedding,
     )
 
     # Step 7: Async DB request logging

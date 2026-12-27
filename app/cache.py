@@ -5,6 +5,7 @@ Uses cosine similarity over pre-computed MiniLM vector embeddings.
 Avoids duplicate transformer allocation in memory.
 """
 
+import hashlib
 import json
 import numpy as np
 import redis.asyncio as redis
@@ -12,6 +13,8 @@ from typing import Tuple, List, Optional, Union
 
 from app.config import get_settings
 from app.models import ComplexityTier
+from app.cache_verification import arithmetic, verify
+from app.cache_verification_v3 import verify as verify_v3
 
 settings = get_settings()
 
@@ -40,106 +43,72 @@ def get_embedding(text: str) -> np.ndarray:
     return get_classifier().encode(text)
 
 
-async def check_cache(
-    query: str,
-    tier: ComplexityTier,
-    redis_client: redis.Redis,
-    user_id: int,
-    query_embedding: Optional[Union[np.ndarray, List[float]]] = None,
-) -> Tuple[Optional[str], float]:
-    """
-    Checks semantic cache for matching responses from the same user.
-    Reuses the classification stage embedding if available to bypass transformer inference.
-    """
-    if query_embedding is None:
-        emb_arr = get_embedding(query)
-    elif isinstance(query_embedding, list):
-        emb_arr = np.array(query_embedding, dtype=np.float32)
-    else:
-        emb_arr = query_embedding
-
-    # Scoped strictly to the specific tenant in Redis
-    emb_key = f"user:{user_id}:cache:embeddings"
-    resp_key = f"user:{user_id}:cache:responses"
-
-    raw_embeddings = await redis_client.get(emb_key)
-    raw_responses = await redis_client.get(resp_key)
-
-    if not raw_embeddings or not raw_responses:
-        return None, 0.0
-
-    try:
-        embeddings = json.loads(raw_embeddings)
-        responses = json.loads(raw_responses)
-    except Exception:
-        return None, 0.0
-
-    best_score = 0.0
-    best_response = None
-    threshold = threshold_map[tier]
-
-    for i, emb in enumerate(embeddings):
-        emb_np = np.array(emb, dtype=np.float32)
-        score = cosine_similarity(emb_arr, emb_np)
-
-        if score > best_score:
-            best_score = score
-            best_response = responses[i]
-
-    # Return match only if similarity meets the threshold defined for that tier
-    if best_score >= threshold:
-        return best_response, best_score
-
-    return None, best_score
+# Versioned entries prevent unverifiable legacy records from being reused.
+def entry_key(user_id, query):
+    return f"user:{user_id}:cache:v2:" + hashlib.sha256(query.encode()).hexdigest()
 
 
-async def store_in_cache(
-    query: str,
-    response: str,
-    tier: ComplexityTier,
-    redis_client: redis.Redis,
-    user_id: int,
-    query_embedding: Optional[Union[np.ndarray, List[float]]] = None,
-) -> None:
-    """
-    Saves a query, its embedding, and its response to the user's Redis cache block.
-    """
-    if query_embedding is None:
-        emb_arr = get_embedding(query)
-    elif isinstance(query_embedding, list):
-        emb_arr = np.array(query_embedding, dtype=np.float32)
-    else:
-        emb_arr = query_embedding
+async def _candidate_records(redis_client, pattern):
+    # SCAN's count is a hint. Slice each page to bound MGET's payload.
+    cursor = 0
+    while True:
+        cursor, keys = await redis_client.scan(cursor, match=pattern, count=128)
+        for start in range(0, len(keys), 128):
+            for record in await redis_client.mget(keys[start:start + 128]):
+                yield record
+        if cursor == 0:
+            return
 
-    emb_key = f"user:{user_id}:cache:embeddings"
-    resp_key = f"user:{user_id}:cache:responses"
 
-    raw_embeddings = await redis_client.get(emb_key)
-    raw_responses = await redis_client.get(resp_key)
+async def check_cache(query, tier, redis_client, user_id, query_embedding=None):
+    return await _check_cache(query, tier, redis_client, user_id, query_embedding,
+                              _candidate_records, verify_v3)
 
-    if raw_embeddings and raw_responses:
+
+async def check_cache_v2(query, tier, redis_client, user_id, query_embedding=None):
+    """Historical policy for reproducing the v2 experiments."""
+    return await _check_cache(query, tier, redis_client, user_id, query_embedding,
+                              _candidate_records, verify)
+
+
+async def _check_cache(query, tier, redis_client, user_id, query_embedding, read_candidates,
+                       verifier):
+    raw = await redis_client.get(entry_key(user_id, query))
+    if raw:
         try:
-            embeddings = json.loads(raw_embeddings)
-            responses = json.loads(raw_responses)
-        except Exception:
-            embeddings = []
-            responses = []
-    else:
-        embeddings = []
-        responses = []
+            entry = json.loads(raw)
+            if entry["query"] == query:
+                return entry["response"], 1.0
+        except (ValueError, KeyError, TypeError):
+            pass
+    emb = get_embedding(query) if query_embedding is None else np.asarray(query_embedding)
+    candidates = []
+    canonical = arithmetic(query)
+    async for raw in read_candidates(redis_client, f"user:{user_id}:cache:v2:*"):
+        if not raw:
+            continue
+        try:
+            entry = json.loads(raw)
+            other = entry["query"]
+            if canonical is not None and canonical == arithmetic(other):
+                return entry["response"], 1.0
+            score = cosine_similarity(emb, np.asarray(entry["embedding"], dtype=np.float32))
+            candidates.append((score, other, entry["response"]))
+        except (ValueError, KeyError, TypeError):
+            continue
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    for score, other, response in candidates:
+        if score < threshold_map[tier]:
+            break
+        if verifier(query, other):
+            return response, score
+    return None, candidates[0][0] if candidates else 0.0
 
-    embeddings.append(emb_arr.tolist())
-    responses.append(response)
 
-    await redis_client.set(emb_key, json.dumps(embeddings))
-    await redis_client.set(resp_key, json.dumps(responses))
-
-    # Set cache expiry based on query complexity (shorter TTL for complex models)
-    ttl_map = {
-        ComplexityTier.SIMPLE: settings.CACHE_TTL_SIMPLE,
-        ComplexityTier.MEDIUM: settings.CACHE_TTL_MEDIUM,
-        ComplexityTier.COMPLEX: settings.CACHE_TTL_COMPLEX,
-    }
-    ttl = ttl_map[tier]
-    await redis_client.expire(emb_key, ttl)
-    await redis_client.expire(resp_key, ttl)
+async def store_in_cache(query, response, tier, redis_client, user_id, query_embedding=None):
+    emb = get_embedding(query) if query_embedding is None else np.asarray(query_embedding)
+    ttl = {ComplexityTier.SIMPLE: settings.CACHE_TTL_SIMPLE,
+           ComplexityTier.MEDIUM: settings.CACHE_TTL_MEDIUM,
+           ComplexityTier.COMPLEX: settings.CACHE_TTL_COMPLEX}[tier]
+    entry = {"query": query, "response": response, "embedding": emb.tolist(), "schema": 2}
+    await redis_client.set(entry_key(user_id, query), json.dumps(entry), ex=ttl)

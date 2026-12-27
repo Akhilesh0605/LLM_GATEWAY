@@ -1,0 +1,4496 @@
+{
+  "summary": {
+    "legacy_original": {
+      "hit": {
+        "n": 60,
+        "ms": [
+          36.273,
+          51.438,
+          58.431
+        ],
+        "embeddings": 120,
+        "provider_calls": 0
+      },
+      "exact_hit": {
+        "n": 40,
+        "ms": [
+          36.46,
+          51.438,
+          59.064
+        ],
+        "embeddings": 80,
+        "provider_calls": 0
+      },
+      "semantic_hit": {
+        "n": 20,
+        "ms": [
+          34.673,
+          45.994,
+          54.468
+        ],
+        "embeddings": 40,
+        "provider_calls": 0
+      },
+      "miss": {
+        "n": 60,
+        "ms": [
+          68.965,
+          95.256,
+          116.827
+        ],
+        "embeddings": 180,
+        "provider_calls": 60
+      }
+    },
+    "legacy_reuse": {
+      "hit": {
+        "n": 60,
+        "ms": [
+          22.448,
+          29.06,
+          31.734
+        ],
+        "embeddings": 60,
+        "provider_calls": 0
+      },
+      "exact_hit": {
+        "n": 40,
+        "ms": [
+          22.539,
+          28.332,
+          30.01
+        ],
+        "embeddings": 40,
+        "provider_calls": 0
+      },
+      "semantic_hit": {
+        "n": 20,
+        "ms": [
+          21.954,
+          29.647,
+          32.588
+        ],
+        "embeddings": 20,
+        "provider_calls": 0
+      },
+      "miss": {
+        "n": 60,
+        "ms": [
+          37.027,
+          51.743,
+          59.23
+        ],
+        "embeddings": 60,
+        "provider_calls": 60
+      }
+    },
+    "hybrid_no_reuse": {
+      "hit": {
+        "n": 60,
+        "ms": [
+          22.768,
+          46.342,
+          53.804
+        ],
+        "embeddings": 80,
+        "provider_calls": 0
+      },
+      "exact_hit": {
+        "n": 40,
+        "ms": [
+          20.118,
+          30.022,
+          33.975
+        ],
+        "embeddings": 40,
+        "provider_calls": 0
+      },
+      "semantic_hit": {
+        "n": 20,
+        "ms": [
+          41.976,
+          50.406,
+          57.58
+        ],
+        "embeddings": 40,
+        "provider_calls": 0
+      },
+      "miss": {
+        "n": 60,
+        "ms": [
+          62.721,
+          82.898,
+          107.245
+        ],
+        "embeddings": 180,
+        "provider_calls": 60
+      }
+    },
+    "hybrid_reuse": {
+      "hit": {
+        "n": 60,
+        "ms": [
+          19.766,
+          27.116,
+          35.315
+        ],
+        "embeddings": 60,
+        "provider_calls": 0
+      },
+      "exact_hit": {
+        "n": 40,
+        "ms": [
+          17.985,
+          27.169,
+          38.249
+        ],
+        "embeddings": 40,
+        "provider_calls": 0
+      },
+      "semantic_hit": {
+        "n": 20,
+        "ms": [
+          23.285,
+          25.963,
+          27.791
+        ],
+        "embeddings": 20,
+        "provider_calls": 0
+      },
+      "miss": {
+        "n": 60,
+        "ms": [
+          27.665,
+          42.004,
+          57.833
+        ],
+        "embeddings": 60,
+        "provider_calls": 60
+      }
+    }
+  },
+  "samples": [
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 38.768299971707165,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 35.53940000711009,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 17.840500047896057,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 24.25090002361685,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 20.61930001946166,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 62.42179998662323,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 35.862999968230724,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 56.58689996926114,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 29.300599999260157,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 136.00509997922927,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 33.17179996520281,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 24.484099994879216,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 63.06570000015199,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 22.558399999979883,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 33.828700019512326,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 34.718899987638,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 16.58220001263544,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 96.0528000141494,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 61.955700046382844,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 26.419700006954372,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 69.62349999230355,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 25.16069996636361,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 65.56969997473061,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 67.7500999881886,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 59.410199988633394,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 31.041699985507876,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 28.088699968066067,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 60.491700016427785,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 33.055399951990694,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 27.489200001582503,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 62.59739998495206,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 67.81050004065037,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 36.04129998711869,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 22.245400003157556,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 50.630300014745444,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 41.62699996959418,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 34.95860000839457,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 34.544299996923655,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 64.7832999820821,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 31.98070003418252,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 23.99320004042238,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.288999975193292,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 23.55749998241663,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 18.09329999377951,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 39.56060000928119,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.97839999664575,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 17.846899980213493,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 68.64790001418442,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 69.1592000075616,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 41.8420999776572,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.736000045668334,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 26.22610004618764,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 14.598499983549118,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 61.936500016599894,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.281599977053702,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 28.826599998865277,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 34.76389998104423,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 36.600599996745586,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 33.079000015277416,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 19.188000005669892,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 63.78600001335144,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 34.582799999043345,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 19.40429996466264,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 28.233899967744946,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.424599981401116,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 44.34610001044348,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 17.966700019314885,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.835300023667514,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 64.61309996666387,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 25.733000016771257,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 59.55989996436983,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 51.09189997892827,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 67.68320000264794,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 18.843600002583116,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 28.15949998330325,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 22.131499950774014,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 75.14550001360476,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 46.17909999797121,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 39.91450002649799,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 14.769400004297495,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 27.388100046664476,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 64.40989999100566,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 62.03020003158599,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 63.7733000330627,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 24.27749999333173,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 30.06310004275292,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 67.51140003325418,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 30.841299972962588,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 36.77160001825541,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 18.24859995394945,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 24.544799991417676,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 37.05470002023503,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 36.99829999823123,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 16.076600004453212,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 21.150799992028624,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 44.28019997430965,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 21.387399989180267,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 45.767300005536526,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 69.96290001552552,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 49.431700026616454,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 28.141000017058104,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 27.15340000577271,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 42.31910000089556,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 16.082399990409613,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 25.88230004766956,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 27.51779998652637,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 22.26089994655922,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 27.865400013979524,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 26.198300009127706,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 15.729799983091652,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 53.17630001809448,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 67.06530001247302,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 62.130099977366626,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 62.61690001701936,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 16.49040001211688,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 33.54789997683838,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.088499946519732,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 32.855299999937415,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 60.1295999949798,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.93230000557378,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 27.67169999424368,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 64.57260000752285,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 22.44789997348562,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 36.319300008472055,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.82239996222779,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 34.31949997320771,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 20.17189998878166,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 20.796699973288924,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.694000016897917,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 47.848999965935946,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 63.26030002674088,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 58.372999948915094,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 40.50299996742979,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 66.43770000664517,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 29.969099967274815,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 51.20280000846833,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 42.19499998725951,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 45.43620004551485,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 34.12910003680736,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 36.76869999617338,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 70.67390001611784,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 19.391499983612448,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.754999983590096,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 70.46449999324977,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 26.560500031337142,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 16.364599985536188,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 35.59589997166768,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 72.51470000483096,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 26.814900047611445,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 18.05159996729344,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 33.95389998331666,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 75.5801000050269,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 22.83729996997863,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 41.25130001921207,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 53.35209995973855,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 17.700000025797635,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 42.30310005368665,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 57.24629998439923,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 28.770699980668724,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 17.27239997126162,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 17.051000031642616,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 56.53369997162372,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 15.704800025559962,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 59.456300048623234,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 15.403600002173334,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 39.063300006091595,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 39.66819995548576,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 43.365999998059124,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 19.04769998509437,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 25.675899989437312,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 57.35270003788173,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 31.09720000065863,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 52.50190000515431,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 60.60829997295514,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 25.60779999475926,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 41.993699967861176,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 15.399000025354326,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 32.16750000137836,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 76.71729999128729,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 34.09209998790175,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 17.106999992392957,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 47.63850005110726,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 17.135400034021586,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 85.36650001769885,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 23.68189999833703,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 37.557999952696264,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 18.678999971598387,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 32.40580001147464,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 39.165599970147014,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 40.085399989038706,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 18.446600006427616,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 32.5038000009954,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 50.49479997251183,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.347399997059256,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 82.21860002959147,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 59.820299968123436,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.178400027565658,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 28.40680000372231,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 25.484699988737702,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 63.88239999068901,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 48.187100037466735,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 73.60020000487566,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 33.741199993528426,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 27.65880001243204,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 37.275100010447204,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 17.687200044747442,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 39.33919995324686,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 28.295000025536865,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.883700006175786,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 30.690399988088757,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 19.126500003039837,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 72.51839997479692,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.532900038640946,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.143199992366135,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 37.88599994732067,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 40.98829999566078,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 42.110799986403435,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.66110001457855,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 40.825100033544004,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 20.01649996964261,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 25.843099982012063,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 25.622499990276992,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 55.9038000064902,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 104.37690000981092,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 54.968299984466285,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 30.630199995357543,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 27.056400023866445,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 25.15470003709197,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 103.49969996605068,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 31.020700000226498,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 27.45729999151081,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 33.54179998859763,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 29.57299997797236,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 48.93619997892529,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 40.05410004174337,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 30.975200003013015,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 75.8050000295043,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 69.04560001567006,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 40.452799992635846,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 59.86099998699501,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 21.647999994456768,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 28.440300025977194,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 33.83359999861568,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 26.294700044672936,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 18.003700010012835,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 71.66670000879094,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 44.15139998309314,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 91.23520000139251,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 42.47169999871403,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 49.14309998275712,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 50.701500033028424,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 16.830399981699884,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 80.0485999789089,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 16.481099999509752,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 28.247500013094395,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 59.37380000250414,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 27.223500015679747,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 36.8845000048168,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 33.576900023035705,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.19269998325035,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 33.77310000360012,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 48.075900005642325,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 61.673999996855855,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 20.42980003170669,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 29.306999989785254,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 35.7792999711819,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 25.177700037602335,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 44.92570000002161,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 33.323500014375895,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 56.56490003457293,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 45.40940001606941,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 64.52830001944676,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 30.17119999276474,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 17.588699993211776,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 33.551600005012006,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 67.39040004322305,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 68.49739997414872,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 66.04080001125112,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 32.71100000711158,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 32.37639996223152,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.29640001617372,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 67.74199998471886,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 18.0578000145033,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 40.82560003735125,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 25.563100003637373,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 22.184999950695783,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 54.89759996999055,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.458500006701797,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 30.499999993480742,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 56.77789996843785,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 28.858200006652623,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 34.42690003430471,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 39.02280004695058,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 18.430199997965246,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 69.52590000582859,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 34.12099997512996,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 14.910600031726062,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 18.202000006567687,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 25.158000004012138,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 68.94560001092032,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 37.20630001043901,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 17.99079996999353,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.545899963006377,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 69.673000019975,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 82.45889999670908,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 44.71139999805018,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 26.838599995244294,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.04010002221912,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 50.82070000935346,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 86.54749998822808,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 25.50889999838546,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 37.197900004684925,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 30.326300009619445,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 29.36859999317676,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 14.126099995337427,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 22.266499989200383,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 37.10549999959767,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 49.933800008147955,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.823399991262704,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 35.20019998541102,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 42.00660000788048,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.427299965173006,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 61.36190000688657,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 63.348099996801466,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 22.81520003452897,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 29.559899994637817,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 67.10929999826476,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 36.097000003792346,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 24.957099987659603,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 51.84330005431548,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 33.781400008592755,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 68.98480001837015,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 16.6118000051938,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.38819999527186,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.16299995779991,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 57.35869996715337,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.60330004012212,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.786300036590546,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 72.45119998697191,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.216600027401,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 18.18830001866445,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 20.796199969481677,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 52.67110001295805,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 26.542600011453032,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 71.52729999506846,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 69.09550004638731,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 35.951799945905805,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 26.49570000357926,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 51.825800037477165,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 34.284900000784546,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.888199960812926,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 36.74539999337867,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 61.0850999946706,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.141999983228743,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 17.821100016590208,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 51.461299997754395,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 42.0845000189729,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 31.038399960380048,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 29.416599951218814,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 59.39559999387711,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 90.79970000311732,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 70.54869999410585,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 18.904800002928823,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 25.334500009194016,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 15.864700020756572,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 37.954900006297976,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.455899986904114,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 64.29499998921528,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 25.35940002417192,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 78.68649996817112,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 19.493899948429316,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 16.87720004701987,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 69.83409996610135,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 19.345000036992133,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 32.5711999903433,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 31.345399969723076,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 50.60249997768551,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 36.227500007953495,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 23.753600020427257,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 13.577799953054637,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 32.8575000166893,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 30.237699975259602,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 32.75930002564564,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 31.1329000396654,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 33.09450001688674,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 14.908799959812313,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 52.80589999165386,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 34.14609999163076,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 24.561700003687292,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 29.03939998941496,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 66.17999996524304,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 51.69460002798587,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 23.989600013010204,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 66.02329999441281,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 57.1442999644205,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 32.859599974472076,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 24.43010004935786,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 24.80479999212548,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 63.02040000446141,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 25.31769999768585,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 75.14410000294447,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 16.872099949978292,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 16.213499999139458,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 27.668599970638752,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 38.581900007557124,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 24.78269999846816,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 23.37680000346154,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 31.067099946085364,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 37.63460001209751,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 16.37769996887073,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 60.75489998329431,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 29.327499971259385,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 25.416899996344,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 68.85480001801625,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 65.41899999137968,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 25.26149997720495,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 36.5612999885343,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 29.453099996317178,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 47.52219998044893,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.36309996806085,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 33.32919999957085,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 20.06380003876984,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 47.39309998694807,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 22.67869998468086,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 65.66619995282963,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 42.002899979706854,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 23.223600001074374,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 80.53600002313033,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.679399979300797,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 71.63710001623258,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 42.934499972034246,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 35.169699985999614,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 42.054399964399636,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 43.970400001853704,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 111.37130000861362,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 34.12250004475936,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 19.92930000415072,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 21.68920001713559,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 21.902300009969622,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 34.87989999121055,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 78.35849997354671,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 26.08979999786243,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 17.34489999944344,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 63.97120002657175,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 36.36919998098165,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 28.774700011126697,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 19.83890001429245,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 44.09799998393282,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 36.19730001082644,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 18.25909997569397,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.21509997919202,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 63.250300008803606,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 95.2137999702245,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 22.328299994114786,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 24.37209995696321,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 63.36410000221804,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 43.40700001921505,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.321300009731203,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 25.441300007514656,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 23.72339996509254,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 25.097700010519475,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 26.570799993351102,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 39.34529999969527,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 28.86459999717772,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 60.99800002994016,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 65.70179999107495,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 21.045000001322478,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 44.253400003071874,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 33.77069998532534,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 57.50739999348298,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 30.09449999080971,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 51.35110003175214,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 88.15569995203987,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "miss",
+      "query": "Why do flamingos stand on one leg?",
+      "hit": false,
+      "ms": 64.08059998648241,
+      "embeddings": 3,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 19.58250004099682,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "exact_hit",
+      "query": "Why does bread rise?",
+      "hit": true,
+      "ms": 25.33370000310242,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_original",
+      "kind": "semantic_hit",
+      "query": "Define API",
+      "hit": true,
+      "ms": 43.931699998211116,
+      "embeddings": 2,
+      "provider_calls": 0
+    },
+    {
+      "mode": "hybrid_reuse",
+      "kind": "miss",
+      "query": "What are the stages of a lunar eclipse?",
+      "hit": false,
+      "ms": 40.00949999317527,
+      "embeddings": 1,
+      "provider_calls": 1
+    },
+    {
+      "mode": "hybrid_no_reuse",
+      "kind": "exact_hit",
+      "query": "What is memoization?",
+      "hit": true,
+      "ms": 18.300399999134243,
+      "embeddings": 1,
+      "provider_calls": 0
+    },
+    {
+      "mode": "legacy_reuse",
+      "kind": "miss",
+      "query": "How should I mend a torn coat lining?",
+      "hit": false,
+      "ms": 35.25629994692281,
+      "embeddings": 1,
+      "provider_calls": 1
+    }
+  ],
+  "seed": 48291,
+  "backend": "torch"
+}

@@ -1,0 +1,1937 @@
+[
+  [
+    "2+2",
+    "2-2",
+    false
+  ],
+  [
+    "What is 2+2?",
+    "What is 2-2?",
+    false
+  ],
+  [
+    "10-5",
+    "5-10",
+    false
+  ],
+  [
+    "Convert 10 km to miles",
+    "Convert 10 miles to km",
+    false
+  ],
+  [
+    "What is Python 2?",
+    "What is Python 3?",
+    false
+  ],
+  [
+    "What is an API?",
+    "Define API",
+    true
+  ],
+  [
+    "2+2",
+    "Calculate 2 plus 2",
+    true
+  ],
+  [
+    "1+2",
+    "Calculate 1 plus 2",
+    true
+  ],
+  [
+    "1+2",
+    "1-2",
+    false
+  ],
+  [
+    "What is Python 1?",
+    "What is Python 2?",
+    false
+  ],
+  [
+    "Convert 1 km to miles",
+    "Convert 1 miles to km",
+    false
+  ],
+  [
+    "2+2",
+    "Calculate 2 plus 2",
+    true
+  ],
+  [
+    "2+2",
+    "2-2",
+    false
+  ],
+  [
+    "What is Python 2?",
+    "What is Python 3?",
+    false
+  ],
+  [
+    "Convert 2 km to miles",
+    "Convert 2 miles to km",
+    false
+  ],
+  [
+    "3+2",
+    "Calculate 3 plus 2",
+    true
+  ],
+  [
+    "3+2",
+    "3-2",
+    false
+  ],
+  [
+    "What is Python 3?",
+    "What is Python 4?",
+    false
+  ],
+  [
+    "Convert 3 km to miles",
+    "Convert 3 miles to km",
+    false
+  ],
+  [
+    "4+2",
+    "Calculate 4 plus 2",
+    true
+  ],
+  [
+    "4+2",
+    "4-2",
+    false
+  ],
+  [
+    "What is Python 4?",
+    "What is Python 5?",
+    false
+  ],
+  [
+    "Convert 4 km to miles",
+    "Convert 4 miles to km",
+    false
+  ],
+  [
+    "5+2",
+    "Calculate 5 plus 2",
+    true
+  ],
+  [
+    "5+2",
+    "5-2",
+    false
+  ],
+  [
+    "What is Python 5?",
+    "What is Python 6?",
+    false
+  ],
+  [
+    "Convert 5 km to miles",
+    "Convert 5 miles to km",
+    false
+  ],
+  [
+    "6+2",
+    "Calculate 6 plus 2",
+    true
+  ],
+  [
+    "6+2",
+    "6-2",
+    false
+  ],
+  [
+    "What is Python 6?",
+    "What is Python 7?",
+    false
+  ],
+  [
+    "Convert 6 km to miles",
+    "Convert 6 miles to km",
+    false
+  ],
+  [
+    "7+2",
+    "Calculate 7 plus 2",
+    true
+  ],
+  [
+    "7+2",
+    "7-2",
+    false
+  ],
+  [
+    "What is Python 7?",
+    "What is Python 8?",
+    false
+  ],
+  [
+    "Convert 7 km to miles",
+    "Convert 7 miles to km",
+    false
+  ],
+  [
+    "8+2",
+    "Calculate 8 plus 2",
+    true
+  ],
+  [
+    "8+2",
+    "8-2",
+    false
+  ],
+  [
+    "What is Python 8?",
+    "What is Python 9?",
+    false
+  ],
+  [
+    "Convert 8 km to miles",
+    "Convert 8 miles to km",
+    false
+  ],
+  [
+    "9+2",
+    "Calculate 9 plus 2",
+    true
+  ],
+  [
+    "9+2",
+    "9-2",
+    false
+  ],
+  [
+    "What is Python 9?",
+    "What is Python 10?",
+    false
+  ],
+  [
+    "Convert 9 km to miles",
+    "Convert 9 miles to km",
+    false
+  ],
+  [
+    "10+2",
+    "Calculate 10 plus 2",
+    true
+  ],
+  [
+    "10+2",
+    "10-2",
+    false
+  ],
+  [
+    "What is Python 10?",
+    "What is Python 11?",
+    false
+  ],
+  [
+    "Convert 10 km to miles",
+    "Convert 10 miles to km",
+    false
+  ],
+  [
+    "11+2",
+    "Calculate 11 plus 2",
+    true
+  ],
+  [
+    "11+2",
+    "11-2",
+    false
+  ],
+  [
+    "What is Python 11?",
+    "What is Python 12?",
+    false
+  ],
+  [
+    "Convert 11 km to miles",
+    "Convert 11 miles to km",
+    false
+  ],
+  [
+    "12+2",
+    "Calculate 12 plus 2",
+    true
+  ],
+  [
+    "12+2",
+    "12-2",
+    false
+  ],
+  [
+    "What is Python 12?",
+    "What is Python 13?",
+    false
+  ],
+  [
+    "Convert 12 km to miles",
+    "Convert 12 miles to km",
+    false
+  ],
+  [
+    "13+2",
+    "Calculate 13 plus 2",
+    true
+  ],
+  [
+    "13+2",
+    "13-2",
+    false
+  ],
+  [
+    "What is Python 13?",
+    "What is Python 14?",
+    false
+  ],
+  [
+    "Convert 13 km to miles",
+    "Convert 13 miles to km",
+    false
+  ],
+  [
+    "14+2",
+    "Calculate 14 plus 2",
+    true
+  ],
+  [
+    "14+2",
+    "14-2",
+    false
+  ],
+  [
+    "What is Python 14?",
+    "What is Python 15?",
+    false
+  ],
+  [
+    "Convert 14 km to miles",
+    "Convert 14 miles to km",
+    false
+  ],
+  [
+    "15+2",
+    "Calculate 15 plus 2",
+    true
+  ],
+  [
+    "15+2",
+    "15-2",
+    false
+  ],
+  [
+    "What is Python 15?",
+    "What is Python 16?",
+    false
+  ],
+  [
+    "Convert 15 km to miles",
+    "Convert 15 miles to km",
+    false
+  ],
+  [
+    "16+2",
+    "Calculate 16 plus 2",
+    true
+  ],
+  [
+    "16+2",
+    "16-2",
+    false
+  ],
+  [
+    "What is Python 16?",
+    "What is Python 17?",
+    false
+  ],
+  [
+    "Convert 16 km to miles",
+    "Convert 16 miles to km",
+    false
+  ],
+  [
+    "17+2",
+    "Calculate 17 plus 2",
+    true
+  ],
+  [
+    "17+2",
+    "17-2",
+    false
+  ],
+  [
+    "What is Python 17?",
+    "What is Python 18?",
+    false
+  ],
+  [
+    "Convert 17 km to miles",
+    "Convert 17 miles to km",
+    false
+  ],
+  [
+    "18+2",
+    "Calculate 18 plus 2",
+    true
+  ],
+  [
+    "18+2",
+    "18-2",
+    false
+  ],
+  [
+    "What is Python 18?",
+    "What is Python 19?",
+    false
+  ],
+  [
+    "Convert 18 km to miles",
+    "Convert 18 miles to km",
+    false
+  ],
+  [
+    "19+2",
+    "Calculate 19 plus 2",
+    true
+  ],
+  [
+    "19+2",
+    "19-2",
+    false
+  ],
+  [
+    "What is Python 19?",
+    "What is Python 20?",
+    false
+  ],
+  [
+    "Convert 19 km to miles",
+    "Convert 19 miles to km",
+    false
+  ],
+  [
+    "20+2",
+    "Calculate 20 plus 2",
+    true
+  ],
+  [
+    "20+2",
+    "20-2",
+    false
+  ],
+  [
+    "What is Python 20?",
+    "What is Python 21?",
+    false
+  ],
+  [
+    "Convert 20 km to miles",
+    "Convert 20 miles to km",
+    false
+  ],
+  [
+    "21+2",
+    "Calculate 21 plus 2",
+    true
+  ],
+  [
+    "21+2",
+    "21-2",
+    false
+  ],
+  [
+    "What is Python 21?",
+    "What is Python 22?",
+    false
+  ],
+  [
+    "Convert 21 km to miles",
+    "Convert 21 miles to km",
+    false
+  ],
+  [
+    "22+2",
+    "Calculate 22 plus 2",
+    true
+  ],
+  [
+    "22+2",
+    "22-2",
+    false
+  ],
+  [
+    "What is Python 22?",
+    "What is Python 23?",
+    false
+  ],
+  [
+    "Convert 22 km to miles",
+    "Convert 22 miles to km",
+    false
+  ],
+  [
+    "23+2",
+    "Calculate 23 plus 2",
+    true
+  ],
+  [
+    "23+2",
+    "23-2",
+    false
+  ],
+  [
+    "What is Python 23?",
+    "What is Python 24?",
+    false
+  ],
+  [
+    "Convert 23 km to miles",
+    "Convert 23 miles to km",
+    false
+  ],
+  [
+    "24+2",
+    "Calculate 24 plus 2",
+    true
+  ],
+  [
+    "24+2",
+    "24-2",
+    false
+  ],
+  [
+    "What is Python 24?",
+    "What is Python 25?",
+    false
+  ],
+  [
+    "Convert 24 km to miles",
+    "Convert 24 miles to km",
+    false
+  ],
+  [
+    "25+2",
+    "Calculate 25 plus 2",
+    true
+  ],
+  [
+    "25+2",
+    "25-2",
+    false
+  ],
+  [
+    "What is Python 25?",
+    "What is Python 26?",
+    false
+  ],
+  [
+    "Convert 25 km to miles",
+    "Convert 25 miles to km",
+    false
+  ],
+  [
+    "26+2",
+    "Calculate 26 plus 2",
+    true
+  ],
+  [
+    "26+2",
+    "26-2",
+    false
+  ],
+  [
+    "What is Python 26?",
+    "What is Python 27?",
+    false
+  ],
+  [
+    "Convert 26 km to miles",
+    "Convert 26 miles to km",
+    false
+  ],
+  [
+    "27+2",
+    "Calculate 27 plus 2",
+    true
+  ],
+  [
+    "27+2",
+    "27-2",
+    false
+  ],
+  [
+    "What is Python 27?",
+    "What is Python 28?",
+    false
+  ],
+  [
+    "Convert 27 km to miles",
+    "Convert 27 miles to km",
+    false
+  ],
+  [
+    "28+2",
+    "Calculate 28 plus 2",
+    true
+  ],
+  [
+    "28+2",
+    "28-2",
+    false
+  ],
+  [
+    "What is Python 28?",
+    "What is Python 29?",
+    false
+  ],
+  [
+    "Convert 28 km to miles",
+    "Convert 28 miles to km",
+    false
+  ],
+  [
+    "29+2",
+    "Calculate 29 plus 2",
+    true
+  ],
+  [
+    "29+2",
+    "29-2",
+    false
+  ],
+  [
+    "What is Python 29?",
+    "What is Python 30?",
+    false
+  ],
+  [
+    "Convert 29 km to miles",
+    "Convert 29 miles to km",
+    false
+  ],
+  [
+    "30+2",
+    "Calculate 30 plus 2",
+    true
+  ],
+  [
+    "30+2",
+    "30-2",
+    false
+  ],
+  [
+    "What is Python 30?",
+    "What is Python 31?",
+    false
+  ],
+  [
+    "Convert 30 km to miles",
+    "Convert 30 miles to km",
+    false
+  ],
+  [
+    "31+2",
+    "Calculate 31 plus 2",
+    true
+  ],
+  [
+    "31+2",
+    "31-2",
+    false
+  ],
+  [
+    "What is Python 31?",
+    "What is Python 32?",
+    false
+  ],
+  [
+    "Convert 31 km to miles",
+    "Convert 31 miles to km",
+    false
+  ],
+  [
+    "32+2",
+    "Calculate 32 plus 2",
+    true
+  ],
+  [
+    "32+2",
+    "32-2",
+    false
+  ],
+  [
+    "What is Python 32?",
+    "What is Python 33?",
+    false
+  ],
+  [
+    "Convert 32 km to miles",
+    "Convert 32 miles to km",
+    false
+  ],
+  [
+    "33+2",
+    "Calculate 33 plus 2",
+    true
+  ],
+  [
+    "33+2",
+    "33-2",
+    false
+  ],
+  [
+    "What is Python 33?",
+    "What is Python 34?",
+    false
+  ],
+  [
+    "Convert 33 km to miles",
+    "Convert 33 miles to km",
+    false
+  ],
+  [
+    "34+2",
+    "Calculate 34 plus 2",
+    true
+  ],
+  [
+    "34+2",
+    "34-2",
+    false
+  ],
+  [
+    "What is Python 34?",
+    "What is Python 35?",
+    false
+  ],
+  [
+    "Convert 34 km to miles",
+    "Convert 34 miles to km",
+    false
+  ],
+  [
+    "35+2",
+    "Calculate 35 plus 2",
+    true
+  ],
+  [
+    "35+2",
+    "35-2",
+    false
+  ],
+  [
+    "What is Python 35?",
+    "What is Python 36?",
+    false
+  ],
+  [
+    "Convert 35 km to miles",
+    "Convert 35 miles to km",
+    false
+  ],
+  [
+    "36+2",
+    "Calculate 36 plus 2",
+    true
+  ],
+  [
+    "36+2",
+    "36-2",
+    false
+  ],
+  [
+    "What is Python 36?",
+    "What is Python 37?",
+    false
+  ],
+  [
+    "Convert 36 km to miles",
+    "Convert 36 miles to km",
+    false
+  ],
+  [
+    "37+2",
+    "Calculate 37 plus 2",
+    true
+  ],
+  [
+    "37+2",
+    "37-2",
+    false
+  ],
+  [
+    "What is Python 37?",
+    "What is Python 38?",
+    false
+  ],
+  [
+    "Convert 37 km to miles",
+    "Convert 37 miles to km",
+    false
+  ],
+  [
+    "38+2",
+    "Calculate 38 plus 2",
+    true
+  ],
+  [
+    "38+2",
+    "38-2",
+    false
+  ],
+  [
+    "What is Python 38?",
+    "What is Python 39?",
+    false
+  ],
+  [
+    "Convert 38 km to miles",
+    "Convert 38 miles to km",
+    false
+  ],
+  [
+    "39+2",
+    "Calculate 39 plus 2",
+    true
+  ],
+  [
+    "39+2",
+    "39-2",
+    false
+  ],
+  [
+    "What is Python 39?",
+    "What is Python 40?",
+    false
+  ],
+  [
+    "Convert 39 km to miles",
+    "Convert 39 miles to km",
+    false
+  ],
+  [
+    "40+2",
+    "Calculate 40 plus 2",
+    true
+  ],
+  [
+    "40+2",
+    "40-2",
+    false
+  ],
+  [
+    "What is Python 40?",
+    "What is Python 41?",
+    false
+  ],
+  [
+    "Convert 40 km to miles",
+    "Convert 40 miles to km",
+    false
+  ],
+  [
+    "41+2",
+    "Calculate 41 plus 2",
+    true
+  ],
+  [
+    "41+2",
+    "41-2",
+    false
+  ],
+  [
+    "What is Python 41?",
+    "What is Python 42?",
+    false
+  ],
+  [
+    "Convert 41 km to miles",
+    "Convert 41 miles to km",
+    false
+  ],
+  [
+    "42+2",
+    "Calculate 42 plus 2",
+    true
+  ],
+  [
+    "42+2",
+    "42-2",
+    false
+  ],
+  [
+    "What is Python 42?",
+    "What is Python 43?",
+    false
+  ],
+  [
+    "Convert 42 km to miles",
+    "Convert 42 miles to km",
+    false
+  ],
+  [
+    "43+2",
+    "Calculate 43 plus 2",
+    true
+  ],
+  [
+    "43+2",
+    "43-2",
+    false
+  ],
+  [
+    "What is Python 43?",
+    "What is Python 44?",
+    false
+  ],
+  [
+    "Convert 43 km to miles",
+    "Convert 43 miles to km",
+    false
+  ],
+  [
+    "44+2",
+    "Calculate 44 plus 2",
+    true
+  ],
+  [
+    "44+2",
+    "44-2",
+    false
+  ],
+  [
+    "What is Python 44?",
+    "What is Python 45?",
+    false
+  ],
+  [
+    "Convert 44 km to miles",
+    "Convert 44 miles to km",
+    false
+  ],
+  [
+    "45+2",
+    "Calculate 45 plus 2",
+    true
+  ],
+  [
+    "45+2",
+    "45-2",
+    false
+  ],
+  [
+    "What is Python 45?",
+    "What is Python 46?",
+    false
+  ],
+  [
+    "Convert 45 km to miles",
+    "Convert 45 miles to km",
+    false
+  ],
+  [
+    "46+2",
+    "Calculate 46 plus 2",
+    true
+  ],
+  [
+    "46+2",
+    "46-2",
+    false
+  ],
+  [
+    "What is Python 46?",
+    "What is Python 47?",
+    false
+  ],
+  [
+    "Convert 46 km to miles",
+    "Convert 46 miles to km",
+    false
+  ],
+  [
+    "47+2",
+    "Calculate 47 plus 2",
+    true
+  ],
+  [
+    "47+2",
+    "47-2",
+    false
+  ],
+  [
+    "What is Python 47?",
+    "What is Python 48?",
+    false
+  ],
+  [
+    "Convert 47 km to miles",
+    "Convert 47 miles to km",
+    false
+  ],
+  [
+    "48+2",
+    "Calculate 48 plus 2",
+    true
+  ],
+  [
+    "48+2",
+    "48-2",
+    false
+  ],
+  [
+    "What is Python 48?",
+    "What is Python 49?",
+    false
+  ],
+  [
+    "Convert 48 km to miles",
+    "Convert 48 miles to km",
+    false
+  ],
+  [
+    "49+2",
+    "Calculate 49 plus 2",
+    true
+  ],
+  [
+    "49+2",
+    "49-2",
+    false
+  ],
+  [
+    "What is Python 49?",
+    "What is Python 50?",
+    false
+  ],
+  [
+    "Convert 49 km to miles",
+    "Convert 49 miles to km",
+    false
+  ],
+  [
+    "50+2",
+    "Calculate 50 plus 2",
+    true
+  ],
+  [
+    "50+2",
+    "50-2",
+    false
+  ],
+  [
+    "What is Python 50?",
+    "What is Python 51?",
+    false
+  ],
+  [
+    "Convert 50 km to miles",
+    "Convert 50 miles to km",
+    false
+  ],
+  [
+    "51+2",
+    "Calculate 51 plus 2",
+    true
+  ],
+  [
+    "51+2",
+    "51-2",
+    false
+  ],
+  [
+    "What is Python 51?",
+    "What is Python 52?",
+    false
+  ],
+  [
+    "Convert 51 km to miles",
+    "Convert 51 miles to km",
+    false
+  ],
+  [
+    "52+2",
+    "Calculate 52 plus 2",
+    true
+  ],
+  [
+    "52+2",
+    "52-2",
+    false
+  ],
+  [
+    "What is Python 52?",
+    "What is Python 53?",
+    false
+  ],
+  [
+    "Convert 52 km to miles",
+    "Convert 52 miles to km",
+    false
+  ],
+  [
+    "53+2",
+    "Calculate 53 plus 2",
+    true
+  ],
+  [
+    "53+2",
+    "53-2",
+    false
+  ],
+  [
+    "What is Python 53?",
+    "What is Python 54?",
+    false
+  ],
+  [
+    "Convert 53 km to miles",
+    "Convert 53 miles to km",
+    false
+  ],
+  [
+    "54+2",
+    "Calculate 54 plus 2",
+    true
+  ],
+  [
+    "54+2",
+    "54-2",
+    false
+  ],
+  [
+    "What is Python 54?",
+    "What is Python 55?",
+    false
+  ],
+  [
+    "Convert 54 km to miles",
+    "Convert 54 miles to km",
+    false
+  ],
+  [
+    "55+2",
+    "Calculate 55 plus 2",
+    true
+  ],
+  [
+    "55+2",
+    "55-2",
+    false
+  ],
+  [
+    "What is Python 55?",
+    "What is Python 56?",
+    false
+  ],
+  [
+    "Convert 55 km to miles",
+    "Convert 55 miles to km",
+    false
+  ],
+  [
+    "56+2",
+    "Calculate 56 plus 2",
+    true
+  ],
+  [
+    "56+2",
+    "56-2",
+    false
+  ],
+  [
+    "What is Python 56?",
+    "What is Python 57?",
+    false
+  ],
+  [
+    "Convert 56 km to miles",
+    "Convert 56 miles to km",
+    false
+  ],
+  [
+    "57+2",
+    "Calculate 57 plus 2",
+    true
+  ],
+  [
+    "57+2",
+    "57-2",
+    false
+  ],
+  [
+    "What is Python 57?",
+    "What is Python 58?",
+    false
+  ],
+  [
+    "Convert 57 km to miles",
+    "Convert 57 miles to km",
+    false
+  ],
+  [
+    "58+2",
+    "Calculate 58 plus 2",
+    true
+  ],
+  [
+    "58+2",
+    "58-2",
+    false
+  ],
+  [
+    "What is Python 58?",
+    "What is Python 59?",
+    false
+  ],
+  [
+    "Convert 58 km to miles",
+    "Convert 58 miles to km",
+    false
+  ],
+  [
+    "59+2",
+    "Calculate 59 plus 2",
+    true
+  ],
+  [
+    "59+2",
+    "59-2",
+    false
+  ],
+  [
+    "What is Python 59?",
+    "What is Python 60?",
+    false
+  ],
+  [
+    "Convert 59 km to miles",
+    "Convert 59 miles to km",
+    false
+  ],
+  [
+    "60+2",
+    "Calculate 60 plus 2",
+    true
+  ],
+  [
+    "60+2",
+    "60-2",
+    false
+  ],
+  [
+    "What is Python 60?",
+    "What is Python 61?",
+    false
+  ],
+  [
+    "Convert 60 km to miles",
+    "Convert 60 miles to km",
+    false
+  ],
+  [
+    "61+2",
+    "Calculate 61 plus 2",
+    true
+  ],
+  [
+    "61+2",
+    "61-2",
+    false
+  ],
+  [
+    "What is Python 61?",
+    "What is Python 62?",
+    false
+  ],
+  [
+    "Convert 61 km to miles",
+    "Convert 61 miles to km",
+    false
+  ],
+  [
+    "62+2",
+    "Calculate 62 plus 2",
+    true
+  ],
+  [
+    "62+2",
+    "62-2",
+    false
+  ],
+  [
+    "What is Python 62?",
+    "What is Python 63?",
+    false
+  ],
+  [
+    "Convert 62 km to miles",
+    "Convert 62 miles to km",
+    false
+  ],
+  [
+    "63+2",
+    "Calculate 63 plus 2",
+    true
+  ],
+  [
+    "63+2",
+    "63-2",
+    false
+  ],
+  [
+    "What is Python 63?",
+    "What is Python 64?",
+    false
+  ],
+  [
+    "Convert 63 km to miles",
+    "Convert 63 miles to km",
+    false
+  ],
+  [
+    "64+2",
+    "Calculate 64 plus 2",
+    true
+  ],
+  [
+    "64+2",
+    "64-2",
+    false
+  ],
+  [
+    "What is Python 64?",
+    "What is Python 65?",
+    false
+  ],
+  [
+    "Convert 64 km to miles",
+    "Convert 64 miles to km",
+    false
+  ],
+  [
+    "65+2",
+    "Calculate 65 plus 2",
+    true
+  ],
+  [
+    "65+2",
+    "65-2",
+    false
+  ],
+  [
+    "What is Python 65?",
+    "What is Python 66?",
+    false
+  ],
+  [
+    "Convert 65 km to miles",
+    "Convert 65 miles to km",
+    false
+  ],
+  [
+    "What is API?",
+    "Define API",
+    true
+  ],
+  [
+    "What is API?",
+    "What is HTTP?",
+    false
+  ],
+  [
+    "What is HTTP?",
+    "Define HTTP",
+    true
+  ],
+  [
+    "What is HTTP?",
+    "What is DNS?",
+    false
+  ],
+  [
+    "What is DNS?",
+    "Define DNS",
+    true
+  ],
+  [
+    "What is DNS?",
+    "What is TCP?",
+    false
+  ],
+  [
+    "What is TCP?",
+    "Define TCP",
+    true
+  ],
+  [
+    "What is TCP?",
+    "What is UDP?",
+    false
+  ],
+  [
+    "What is UDP?",
+    "Define UDP",
+    true
+  ],
+  [
+    "What is UDP?",
+    "What is JSON?",
+    false
+  ],
+  [
+    "What is JSON?",
+    "Define JSON",
+    true
+  ],
+  [
+    "What is JSON?",
+    "What is XML?",
+    false
+  ],
+  [
+    "What is XML?",
+    "Define XML",
+    true
+  ],
+  [
+    "What is XML?",
+    "What is HTML?",
+    false
+  ],
+  [
+    "What is HTML?",
+    "Define HTML",
+    true
+  ],
+  [
+    "What is HTML?",
+    "What is CSS?",
+    false
+  ],
+  [
+    "What is CSS?",
+    "Define CSS",
+    true
+  ],
+  [
+    "What is CSS?",
+    "What is SQL?",
+    false
+  ],
+  [
+    "What is SQL?",
+    "Define SQL",
+    true
+  ],
+  [
+    "What is SQL?",
+    "What is database?",
+    false
+  ],
+  [
+    "What is database?",
+    "Define database",
+    true
+  ],
+  [
+    "What is database?",
+    "What is compiler?",
+    false
+  ],
+  [
+    "What is compiler?",
+    "Define compiler",
+    true
+  ],
+  [
+    "What is compiler?",
+    "What is interpreter?",
+    false
+  ],
+  [
+    "What is interpreter?",
+    "Define interpreter",
+    true
+  ],
+  [
+    "What is interpreter?",
+    "What is recursion?",
+    false
+  ],
+  [
+    "What is recursion?",
+    "Define recursion",
+    true
+  ],
+  [
+    "What is recursion?",
+    "What is iteration?",
+    false
+  ],
+  [
+    "What is iteration?",
+    "Define iteration",
+    true
+  ],
+  [
+    "What is iteration?",
+    "What is variable?",
+    false
+  ],
+  [
+    "What is variable?",
+    "Define variable",
+    true
+  ],
+  [
+    "What is variable?",
+    "What is constant?",
+    false
+  ],
+  [
+    "What is constant?",
+    "Define constant",
+    true
+  ],
+  [
+    "What is constant?",
+    "What is function?",
+    false
+  ],
+  [
+    "What is function?",
+    "Define function",
+    true
+  ],
+  [
+    "What is function?",
+    "What is class?",
+    false
+  ],
+  [
+    "What is class?",
+    "Define class",
+    true
+  ],
+  [
+    "What is class?",
+    "What is object?",
+    false
+  ],
+  [
+    "What is object?",
+    "Define object",
+    true
+  ],
+  [
+    "What is object?",
+    "What is inheritance?",
+    false
+  ],
+  [
+    "What is inheritance?",
+    "Define inheritance",
+    true
+  ],
+  [
+    "What is inheritance?",
+    "What is polymorphism?",
+    false
+  ],
+  [
+    "What is polymorphism?",
+    "Define polymorphism",
+    true
+  ],
+  [
+    "What is polymorphism?",
+    "What is encapsulation?",
+    false
+  ],
+  [
+    "What is encapsulation?",
+    "Define encapsulation",
+    true
+  ],
+  [
+    "What is encapsulation?",
+    "What is abstraction?",
+    false
+  ],
+  [
+    "What is abstraction?",
+    "Define abstraction",
+    true
+  ],
+  [
+    "What is abstraction?",
+    "What is interface?",
+    false
+  ],
+  [
+    "What is interface?",
+    "Define interface",
+    true
+  ],
+  [
+    "What is interface?",
+    "What is protocol?",
+    false
+  ],
+  [
+    "What is protocol?",
+    "Define protocol",
+    true
+  ],
+  [
+    "What is protocol?",
+    "What is server?",
+    false
+  ],
+  [
+    "What is server?",
+    "Define server",
+    true
+  ],
+  [
+    "What is server?",
+    "What is client?",
+    false
+  ],
+  [
+    "What is client?",
+    "Define client",
+    true
+  ],
+  [
+    "What is client?",
+    "What is browser?",
+    false
+  ],
+  [
+    "What is browser?",
+    "Define browser",
+    true
+  ],
+  [
+    "What is browser?",
+    "What is cookie?",
+    false
+  ],
+  [
+    "What is cookie?",
+    "Define cookie",
+    true
+  ],
+  [
+    "What is cookie?",
+    "What is session?",
+    false
+  ],
+  [
+    "What is session?",
+    "Define session",
+    true
+  ],
+  [
+    "What is session?",
+    "What is authentication?",
+    false
+  ],
+  [
+    "What is authentication?",
+    "Define authentication",
+    true
+  ],
+  [
+    "What is authentication?",
+    "What is authorization?",
+    false
+  ],
+  [
+    "What is authorization?",
+    "Define authorization",
+    true
+  ],
+  [
+    "What is authorization?",
+    "What is encryption?",
+    false
+  ],
+  [
+    "What is encryption?",
+    "Define encryption",
+    true
+  ],
+  [
+    "What is encryption?",
+    "What is hashing?",
+    false
+  ],
+  [
+    "What is hashing?",
+    "Define hashing",
+    true
+  ],
+  [
+    "What is hashing?",
+    "What is compression?",
+    false
+  ],
+  [
+    "What is compression?",
+    "Define compression",
+    true
+  ],
+  [
+    "What is compression?",
+    "What is serialization?",
+    false
+  ],
+  [
+    "What is serialization?",
+    "Define serialization",
+    true
+  ],
+  [
+    "What is serialization?",
+    "What is deserialization?",
+    false
+  ],
+  [
+    "What is deserialization?",
+    "Define deserialization",
+    true
+  ],
+  [
+    "What is deserialization?",
+    "What is concurrency?",
+    false
+  ],
+  [
+    "What is concurrency?",
+    "Define concurrency",
+    true
+  ],
+  [
+    "What is concurrency?",
+    "What is parallelism?",
+    false
+  ],
+  [
+    "What is parallelism?",
+    "Define parallelism",
+    true
+  ],
+  [
+    "What is parallelism?",
+    "What is thread?",
+    false
+  ],
+  [
+    "What is thread?",
+    "Define thread",
+    true
+  ],
+  [
+    "What is thread?",
+    "What is process?",
+    false
+  ],
+  [
+    "What is process?",
+    "Define process",
+    true
+  ],
+  [
+    "What is process?",
+    "What is deadlock?",
+    false
+  ],
+  [
+    "What is deadlock?",
+    "Define deadlock",
+    true
+  ],
+  [
+    "What is deadlock?",
+    "What is semaphore?",
+    false
+  ],
+  [
+    "What is semaphore?",
+    "Define semaphore",
+    true
+  ],
+  [
+    "What is semaphore?",
+    "What is mutex?",
+    false
+  ],
+  [
+    "What is mutex?",
+    "Define mutex",
+    true
+  ],
+  [
+    "What is mutex?",
+    "What is queue?",
+    false
+  ],
+  [
+    "What is queue?",
+    "Define queue",
+    true
+  ],
+  [
+    "What is queue?",
+    "What is stack?",
+    false
+  ],
+  [
+    "What is stack?",
+    "Define stack",
+    true
+  ],
+  [
+    "What is stack?",
+    "What is array?",
+    false
+  ],
+  [
+    "What is array?",
+    "Define array",
+    true
+  ],
+  [
+    "What is array?",
+    "What is linked list?",
+    false
+  ],
+  [
+    "What is linked list?",
+    "Define linked list",
+    true
+  ],
+  [
+    "What is linked list?",
+    "What is binary tree?",
+    false
+  ],
+  [
+    "What is binary tree?",
+    "Define binary tree",
+    true
+  ],
+  [
+    "What is binary tree?",
+    "What is graph?",
+    false
+  ],
+  [
+    "What is graph?",
+    "Define graph",
+    true
+  ],
+  [
+    "What is graph?",
+    "What is heap?",
+    false
+  ],
+  [
+    "What is heap?",
+    "Define heap",
+    true
+  ],
+  [
+    "What is heap?",
+    "What is sorting?",
+    false
+  ],
+  [
+    "What is sorting?",
+    "Define sorting",
+    true
+  ],
+  [
+    "What is sorting?",
+    "What is searching?",
+    false
+  ],
+  [
+    "What is searching?",
+    "Define searching",
+    true
+  ],
+  [
+    "What is searching?",
+    "What is index?",
+    false
+  ],
+  [
+    "What is index?",
+    "Define index",
+    true
+  ],
+  [
+    "What is index?",
+    "What is transaction?",
+    false
+  ],
+  [
+    "What is transaction?",
+    "Define transaction",
+    true
+  ],
+  [
+    "What is transaction?",
+    "What is rollback?",
+    false
+  ],
+  [
+    "What is rollback?",
+    "Define rollback",
+    true
+  ],
+  [
+    "What is rollback?",
+    "What is commit?",
+    false
+  ],
+  [
+    "What is commit?",
+    "Define commit",
+    true
+  ],
+  [
+    "What is commit?",
+    "What is replication?",
+    false
+  ],
+  [
+    "What is replication?",
+    "Define replication",
+    true
+  ],
+  [
+    "What is replication?",
+    "What is partitioning?",
+    false
+  ],
+  [
+    "What is partitioning?",
+    "Define partitioning",
+    true
+  ],
+  [
+    "What is partitioning?",
+    "What is API?",
+    false
+  ]
+]

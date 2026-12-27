@@ -121,7 +121,7 @@ class ClassificationService:
             return
 
         state_dict = self._torch.load(str(MLP_WEIGHTS_FILE), map_location="cpu")
-        clean = {k.replace("network.", "fc."): v for k, v in state_dict.items()}
+        clean = {k.removeprefix("network.").removeprefix("fc."): v for k, v in state_dict.items()}
         model = self._torch.nn.Sequential(
             self._torch.nn.Linear(EMBEDDING_DIM, 64),
             self._torch.nn.ReLU(),

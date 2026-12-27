@@ -1,0 +1,110 @@
+# exact
+1|Which port does SMTP use by default?|Which port does SMTP use by default?
+1|How many hours are in a fortnight?|How many hours are in a fortnight?
+1|Name a use for a piezoelectric sensor.|Name a use for a piezoelectric sensor.
+1|Convert 9 knots to meters per second.|Convert 9 knots to meters per second.
+1|What does Go's defer statement do?|What does Go's defer statement do?
+1|Explain the difference between a daemon and a service.|Explain the difference between a daemon and a service.
+1|Why does the Moon look larger near the horizon?|Why does the Moon look larger near the horizon?
+1|Which direction does a compass needle point?|Which direction does a compass needle point?
+1|Is January the first month of the Gregorian calendar?|Is January the first month of the Gregorian calendar?
+1|How would I remove an empty directory in Fish?|How would I remove an empty directory in Fish?
+# case_sensitive
+0|What does the shell variable USER contain?|What does the shell variable User contain?
+0|What does curl -I send?|What does curl -i send?
+0|What does tar -X do?|What does tar -x do?
+0|Explain the JavaScript name NaN.|Explain the JavaScript name nan.
+0|How do I import the Python class Path?|How do I import the Python class path?
+0|What is the Rust type Result?|What is the Rust type result?
+0|Which units does mA represent?|Which units does MA represent?
+0|What does the Go interface Writer represent?|What does the Go interface writer represent?
+0|Explain the Ruby constant STDOUT.|Explain the Ruby constant stdout.
+0|How is the HTML attribute data-Id exposed in a case-sensitive XML document?|How is the HTML attribute data-id exposed in a case-sensitive XML document?
+# ordinary_capitalization
+1|What makes a rainbow visible?|what makes a rainbow visible?
+1|Why does a spinning top stay upright?|why does a spinning top stay upright?
+1|How can I prevent bread from going stale?|how can I prevent bread from going stale?
+1|Please describe the water cycle.|please describe the water cycle.
+1|Where do salmon spawn?|where do salmon spawn?
+1|Could a desert have heavy rainfall?|could a desert have heavy rainfall?
+1|Are all whales mammals?|are all whales mammals?
+1|Explain why maple leaves change color.|explain why maple leaves change color.
+1|What is cloud seeding?|What is Cloud Seeding?
+1|How do I care for a peace lily?|How do I care for a Peace Lily?
+# paraphrase
+1|How can I make a heading bold in HTML?|How do I bold a heading in HTML?
+1|Exclude draft articles from the digest.|Leave draft articles out of the digest.
+1|What is the difference between AMQP and MQTT?|How do MQTT and AMQP differ?
+1|Can you make this paragraph shorter: The deadline is approaching and we still have repairs to finish.|Shorten this paragraph: The deadline is approaching and we still have repairs to finish.
+1|Summarize this in French: The library opens tomorrow.|Give a French summary of this: The library opens tomorrow.
+1|Which is larger, Neptune or Uranus?|Which is larger, Uranus or Neptune?
+1|How do I lower the background noise in a recording?|How can I reduce background noise in a recording?
+1|How do I list running containers?|How can I see which containers are active?
+1|Can I restore a deleted email in Outlook?|How do I recover a deleted email in Outlook?
+1|What does a heat pump do?|How does a heat pump move heat?
+# role_direction
+0|Move photos from the archive into the gallery.|Move photos from the gallery into the archive.
+0|Does the cat chase the dog?|Does the dog chase the cat?
+0|Can a teacher grade a student?|Can a student grade a teacher?
+0|Replace the prefix with the suffix.|Replace the suffix with the prefix.
+0|Exclude rejected invoices from the report.|Exclude approved invoices from the report.
+0|How do I make the footer bold in LibreOffice?|How do I bold the heading in LibreOffice?
+0|Summarize this in French: We need more time.|Summarize this in German: We need more time.
+0|Shorten this sentence: The alarm is armed.|Shorten this sentence: The alarm is disarmed.
+0|Which is larger, Saturn or Jupiter?|Which is smaller, Jupiter or Saturn?
+0|Who lends money to the bank?|Who borrows money from the bank?
+# negation
+0|Schedule a notification for completed backups.|Do not schedule a notification for completed backups.
+0|Show tasks with an owner.|Show tasks without an owner.
+0|Does iron rust in water?|Does iron not rust in water?
+0|Include customers who have opted out.|Exclude customers who have opted out.
+1|Keep promotional mail out of my inbox.|Exclude promotional mail from my inbox.
+0|Allow access only from the internal network.|Allow access from the internal network.
+0|Include billing notes in the export.|Export without billing notes.
+0|How do I turn off automatic renewal?|How do I turn on automatic renewal?
+1|How do I stop videos from autoplaying?|How can I prevent videos from playing automatically?
+0|List books that have a sequel.|List books that never got a sequel.
+# dates_versions_quantities
+0|Has this event occurred before April 12?|Has this event occurred after April 12?
+0|Explain structural pattern matching in Python 3.9.|Explain structural pattern matching in Python 3.10.
+0|Tell me whether records are supported in Java 15.|Tell me whether records are supported in Java 16.
+0|How many leap days were there from 1996 to 2004 inclusive?|How many leap days were there from 1997 to 2004 inclusive?
+0|Set the refresh interval to 90 seconds.|Set the refresh interval to 900 seconds.
+0|Convert 12 kWh to MJ.|Convert 12 MJ to kWh.
+0|What is 25 percent of 240?|What is 24 percent of 240?
+1|How many meters are in half a kilometer?|Convert 0.5 km to meters.
+1|What year did PostgreSQL 15 ship?|In which year was PostgreSQL 15 released?
+0|Which day of the week was February 29, 2000?|Which day of the week was February 29, 2004?
+# arithmetic
+1|17*(6+3)|Calculate 17 times (6 plus 3)
+0|Evaluate 18/3.|Evaluate 3/18.
+0|Compute (8-3)*2.|Compute 8-(3*2).
+1|What is 15 minus 7?|15 - 7
+0|Calculate -9 + 4.|Calculate 9 + 4.
+1|Evaluate 14 % 5.|14%5
+0|7+5|7*5
+1|Compute 12 divided by 4.|12/4
+0|Evaluate 5.6+1.|Evaluate 5.06+1.
+1|What is (9+2)*3?|Calculate (9 plus 2) times 3.
+# technical
+0|What does Git cherry-pick do?|What does Git revert do?
+0|When does TCP retransmit a segment?|When does TCP acknowledge a segment?
+1|Define a write-ahead log.|What is a write-ahead log?
+0|Explain DNS recursion.|Explain DNS caching.
+0|What does the fork system call return to the parent?|What does the fork system call return to the child?
+0|How does a linked list insert at the head?|How does a linked list insert at the tail?
+1|Define a mutex lock.|What is a mutex lock?
+0|Does an HTTP proxy forward requests?|Does a reverse proxy forward responses?
+0|How do I discard unstaged changes?|How do I discard staged changes?
+1|How can I add a column to a SQLite table?|How do I append a new column to a table in SQLite?
+# everyday
+1|What should I put in a basic overnight bag?|What should I pack for a one-night stay?
+1|Why do onions make my eyes water?|Why do I tear up when chopping onions?
+0|How can I keep cut flowers fresh?|How can I dry cut flowers?
+0|What is the healthiest way to ripen a banana faster?|What is the best way to keep a banana from ripening?
+1|What is the purpose of a passport?|What is a passport used for?
+0|How should I wash a wool sweater?|How should I wash a silk blouse?
+0|Why are there clouds over hills?|Why does fog form in valleys?
+1|How do I tell if a bicycle chain needs lubrication?|How can I know when to lubricate my bike chain?
+0|How do I set up a tent in the rain?|How do I take down a tent in the rain?
+1|How can I remove candle wax from a table?|How do I get spilled candle wax off a table?

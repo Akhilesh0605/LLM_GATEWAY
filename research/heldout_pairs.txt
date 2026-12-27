@@ -1,0 +1,109 @@
+# exact
+1|What does a capacitor do?|What does a capacitor do?
+1|How do I format a date in Go?|How do I format a date in Go?
+1|Show an example of SQL window functions.|Show an example of SQL window functions.
+1|Convert -40 degrees Celsius to Fahrenheit.|Convert -40 degrees Celsius to Fahrenheit.
+1|What was the release date of Debian 12?|What was the release date of Debian 12?
+1|How do I disable automatic updates?|How do I disable automatic updates?
+1|Why does my sourdough collapse after baking?|Why does my sourdough collapse after baking?
+1|Compare LDAP with SAML.|Compare LDAP with SAML.
+# paraphrase
+1|How can I shrink a PDF file?|How do I reduce the size of a PDF?
+1|What's a good way to remove duplicates from a list in Python?|How do I deduplicate a Python list?
+1|Why does ice float on water?|Why is ice buoyant in water?
+1|Count the lines in a text file using Bash.|How can I get the number of lines in a text file with Bash?
+1|What is exponential backoff?|Define exponential backoff.
+1|What is a circuit breaker in software?|Explain the software circuit breaker pattern.
+1|How can I make text bold in Markdown?|How do I bold text in Markdown?
+1|How do I undo the last Git commit but keep my edits staged?|How can I reset the latest Git commit and retain staged changes?
+1|What causes condensation on a cold glass?|Why do water droplets form outside a chilled glass?
+1|Can you make this sentence shorter: The server is currently unavailable?|Shorten this sentence: The server is currently unavailable.
+1|Explain the greenhouse effect in plain language.|Describe the greenhouse effect in simple terms.
+1|How can I stop my laptop sleeping when the lid is closed?|How do I prevent sleep when closing the laptop lid?
+1|What is a bloom filter?|Define bloom filter.
+1|How do I view free disk space on Linux?|How do I check available disk space on Linux?
+1|Find the largest item in a Java array.|How do I get the maximum element of an array in Java?
+1|Why is the sky blue on a clear day?|What makes the daytime sky appear blue when there are no clouds?
+1|Explain read replicas.|What are read replicas?
+1|Summarize this in Spanish: The build passed.|Give a Spanish summary of this: The build passed.
+1|How do I revert a document to a previous version?|How can I restore an earlier revision of a document?
+1|What is backpressure in a stream?|Define backpressure in a stream.
+# negation
+0|Allow guests to view the dashboard.|Do not allow guests to view the dashboard.
+0|Does the package support Windows?|Does the package not support Windows?
+0|List countries that use the euro.|List countries that do not use the euro.
+1|Exclude archived rows from the report.|Leave archived rows out of the report.
+0|Include images in the export.|Export without images.
+0|How do I enable verbose output?|How do I disable verbose output?
+0|Should the test retry on failure?|Should the test never retry on failure?
+1|How do I prevent the service from starting on boot?|How can I stop the service from launching at startup?
+0|Show jobs with failed checks.|Show jobs with no failed checks.
+0|Can visitors download attachments?|Can visitors view attachments without downloading them?
+# reversed_arguments
+0|Translate this phrase from French to German.|Translate this phrase from German to French.
+0|Copy files from staging to production.|Copy files from production to staging.
+0|Replace tabs with spaces.|Replace spaces with tabs.
+0|Does a square imply a rectangle?|Does a rectangle imply a square?
+0|What does the browser send to the server?|What does the server send to the browser?
+0|How do I export a CSV file to JSON?|How do I export a JSON file to CSV?
+0|Did Alice invite Bob?|Did Bob invite Alice?
+1|What is the difference between TCP and UDP?|How do UDP and TCP differ?
+0|How is the importer affected by the exporter failing?|How is the exporter affected by the importer failing?
+1|Which is larger, Mars or Mercury?|Which is larger, Mercury or Mars?
+# dates_numbers
+0|How many days were in February 2024?|How many days were in February 2025?
+0|Set the maximum batch size to 64.|Set the maximum batch size to 128.
+1|What date is ISO week one of 2024 starting on?|When does the first ISO week of 2024 start?
+0|How long is a 30 minute backup window?|How long is a 45 minute backup window?
+0|How many days are between March 1 and April 1?|How many days are between March 1 and May 1?
+0|Give three examples of data validation.|Give five examples of data validation.
+1|Round 3.14159 to two decimal places.|What is 3.14159 rounded to 2 decimal places?
+0|What is the formula for a 5 percent increase?|What is the formula for a 5 percent decrease?
+0|List events before June 2021.|List events after June 2021.
+0|What does HTTP status 401 mean?|What does HTTP status 403 mean?
+# versions
+0|How are dictionaries ordered in Python 3.5?|How are dictionaries ordered in Python 3.8?
+0|How does pattern matching work in Java 17?|How does pattern matching work in Java 21?
+0|How do I declare typed properties in PHP 7.3?|How do I declare typed properties in PHP 7.4?
+1|What did Python 3.11 change about exception groups?|Describe the exception group changes introduced in Python 3.11.
+0|How do I write a switch expression in C# 7?|How do I write a switch expression in C# 8?
+0|Does Rust edition 2015 have the same module imports as edition 2018?|How do module imports differ between Rust edition 2018 and edition 2021?
+0|How do Python 2.7 and Python 3.6 handle integer division?|How do Python 3.6 and Python 3.12 handle integer division?
+1|List new C++20 features.|What features did C++20 introduce?
+0|How do I use async functions in ECMAScript 2016?|How do I use async functions in ECMAScript 2017?
+0|Explain generics support in Go 1.17.|Explain generics support in Go 1.18.
+# units
+0|Convert 50 pounds to kilograms.|Convert 50 kilograms to pounds.
+0|Convert 20 degrees Celsius to Kelvin.|Convert 20 degrees Fahrenheit to Kelvin.
+1|How many centimeters are in one meter?|Convert a meter to centimeters.
+0|How many bits are in a megabyte?|How many bits are in a megabit?
+0|How far is 12 nautical miles in meters?|How far is 12 statute miles in meters?
+1|Convert 3 hours to minutes.|How many minutes are in three hours?
+0|Convert 7 milligrams to micrograms.|Convert 7 micrograms to milligrams.
+0|Convert 5 US gallons to liters.|Convert 5 imperial gallons to liters.
+1|What is 120 seconds in minutes?|Convert 120 seconds to minutes.
+0|Convert 60 feet per second to miles per hour.|Convert 60 meters per second to miles per hour.
+# case_sensitive
+0|Explain the difference between MiB and MB.|Explain the difference between MiB and Mb.
+0|What does PATH contain on Linux?|What does path contain on Linux?
+0|What does make -C do?|What does make -c do?
+0|What is the distinction between the gene PTEN and the gene TP53?|What is the distinction between the gene PTEN and the protein p53?
+0|What does the Python name False mean?|What does the Python name false mean?
+0|Which shell variable is HOME?|Which shell variable is Home?
+0|Explain the Go method String.|Explain the Go method string.
+1|What is the Windows Path environment variable?|How does the PATH environment variable work on Windows?
+0|What is the name null in JavaScript?|What is the name Null in JavaScript?
+0|What does the Git option -B do?|What does the Git option -b do?
+# technical
+0|How do I change the author of the last Git commit?|How do I change the message of the last Git commit?
+0|How do I set a Redis key expiration?|How do I remove a Redis key expiration?
+0|What does a clustered index change about table storage?|What does a nonclustered index change about table storage?
+0|How do I merge two branches without a merge commit?|How do I merge two branches with a merge commit?
+0|When should I use a left join?|When should I use an inner join?
+0|How do I read the request body in FastAPI?|How do I set the response body in FastAPI?
+0|What is TCP flow control?|What is TCP congestion control?
+1|Why are floating point calculations sometimes inexact?|Why can floating point arithmetic produce rounding errors?
+0|How can I restart a container?|How can I recreate a container?
+0|What does restoring a database snapshot do?|What does creating a database snapshot do?
+0|How does write-through caching behave on writes?|How does write-back caching behave on writes?
+1|What is a race condition?|Define race condition.
