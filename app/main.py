@@ -425,6 +425,9 @@ async def benchmark(
     return await get_benchmark(user_id=user.id)
 
 
-@app.get("/health")
+@app.api_route("/health", methods=["GET", "HEAD"])
 async def health_check():
-    return {"status": "healthy", "redis_connected": redis_client is not None}
+    return {
+        "status": "healthy",
+        "redis_initialized": redis_client is not None
+    }
