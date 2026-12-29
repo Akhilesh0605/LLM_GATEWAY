@@ -50,7 +50,7 @@ MAX_RETRIES = 3
 BACKOFF_FACTOR = 2.0
 
 # TokenRouter config
-TOKENROUTER_API_KEY = os.getenv("TOKENROUTER_API_KEY", "sk-kzs0pRteikatZWOOpHpddFQM6bhU9jx1nsUiuynl1n1fr3jq")
+TOKENROUTER_API_KEY = os.getenv("TOKENROUTER_API_KEY")
 TOKENROUTER_BASE_URL = "https://api.tokenrouter.com/v1"
 LABEL_MODEL = os.getenv("LABEL_MODEL", "z-ai/glm-5.3-free")
 
